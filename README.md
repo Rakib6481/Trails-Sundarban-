@@ -1,6 +1,6 @@
 A prototype travel agency website for domestic tours in Bangladesh (Cox's Bazar, Saint Martin's, Sylhet, the Sundarbans, Bandarban and Rangamati).
 
-**Live site:** https://rakib6481.github.io/sundarban-trails/
+**Live site:** https://rakib6481.github.io/Trails-Sundarban-/
 
 ## Pages
 - `index.html` - Home (hero slider, featured package)
