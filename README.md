@@ -1,10 +1,19 @@
-# Sundarban Trails - prototype website
+A prototype travel agency website for domestic tours in Bangladesh (Cox's Bazar, Saint Martin's, Sylhet, the Sundarbans, Bandarban and Rangamati).
 
-Open this folder in VS Code (File > Open Folder). Right-click `index.html` and choose "Open with Live Server"
-(extension recommended automatically), or just double-click `index.html`. An internet connection is needed for Bootstrap (CDN).
+**Live site:** https://rakib6481.github.io/sundarban-trails/
 
-- `index.html, about.html, destinations.html, destination-detail.html, packages.html, booking.html, contact.html` - main pages
-- `documentation.html` - Task 4 (testing table, site structure diagram, evaluation)
-- `css/style.css` - the single stylesheet
-- `js/app.js` - the single script (slider, filters, validation, cost estimator, FAQ)
-- `images/` - lightweight SVG illustrations (replace with your own compressed photos if you like)
+## Pages
+- `index.html` - Home (hero slider, featured package)
+- `about.html` - Mission, history, guides and staff
+- `destinations.html` - Destination cards with region, tour type and price filters
+- `destination-detail.html` - Single destination with itinerary
+- `packages.html` - Package comparison and price per person
+- `booking.html` - Booking form with validation and live cost estimate
+- `contact.html` - Office details, FAQ accordion, message form
+- `documentation.html` - Browser testing, site structure diagram, evaluation
+
+## Built with
+HTML5, CSS3, JavaScript and Bootstrap 5. One stylesheet (`css/style.css`) and one script (`js/app.js`).
+
+## Features
+Hero slider, scroll-to-top button, destination filters, form validation with past-date rejection, booking cost estimator with 10% group discount for 5 or more travelers, and FAQ accordion.
